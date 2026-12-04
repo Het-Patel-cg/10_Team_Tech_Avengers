@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cleargate-logo.png" alt="ClearGate — Right Access. Safer Data." width="720">
+  <img src="./public/assets/aistudio/image_0b02346a.png" alt="ClearGate — Right Access. Safer Data." width="720">
 </p>
 
 <h1 align="center">ClearGate Access Governance MVP</h1>
